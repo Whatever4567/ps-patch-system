@@ -443,6 +443,7 @@ struct patch_web_context
                       "border:none;border-radius:4px;padding:4px 12px;"
                       "font-size:12px;cursor:pointer;font-family:'Roboto',sans-serif}"
                       ".setting-save:hover{opacity:0.85}"
+                                            "/* Android touch pass: min 48px tap targets, larger controls */body{touch-action:manipulation}.btn-small,a.btn-small{min-height:48px !important;line-height:48px !important;font-size:14px !important;padding:0 16px !important}.tabs .tab a{min-height:48px;padding:12px 16px !important}.patch-card label{min-height:48px}[type='checkbox']+span:not(.lever){padding-left:36px !important;min-height:28px;line-height:28px}[type='checkbox']+span:not(.lever)::before{width:28px !important;height:28px !important}[type='checkbox']:checked+span:not(.lever)::after{width:28px !important;height:28px !important}.search-wrap input{width:100%;max-width:520px;min-height:48px;padding:12px 14px;font-size:16px}.setting-save{min-height:48px;padding:12px 18px;font-size:14px}.setting-control input[type=text],.setting-control input[type=number]{min-height:48px;padding:12px;font-size:16px}details summary{min-height:44px;display:flex;align-items:center}@media (max-width:600px){.setting-row{flex-direction:column;align-items:flex-start}.search-wrap input{width:100%}.file-row{flex-wrap:wrap}}"
                       "</style>"
                       "<script>document.documentElement.className+=' js';</script>"
                       "</head>"
@@ -557,7 +558,7 @@ struct patch_web_context
                     o << "<div class='nojs-toggle'>\n"
                       << "<a class='waves-effect waves-light btn-small'"
                       << " style='background:" << (on ? "#e57373" : "var(--accent)") << ";color:#000;"
-                                                                                        "padding:0 8px;height:24px;line-height:24px;font-size:11px'"
+                                                                                        "padding:0 8px;height:48px;line-height:48px;font-size:14px'"
                       << " href='/set_setting?field=" << he(se.field)
                       << "&amp;value=" << (on ? "0" : "1") << "&amp;ret=/settings'>"
                       << (on ? "Disable" : "Enable") << "</a>\n"
@@ -802,7 +803,7 @@ struct patch_web_context
                 o << "<div class='nojs-toggle'>\n"
                   << "<a class='waves-effect waves-light btn-small'"
                   << " style='background:" << (on ? "#e57373" : "var(--accent)") << ";color:#000;"
-                                                                                    "padding:0 8px;height:24px;line-height:24px;font-size:11px;margin-right:8px'"
+                                                                                    "padding:0 8px;height:48px;line-height:48px;font-size:14px;margin-right:8px'"
                   << " href='/toggle?hash=" << e.hash << "&amp;v=" << (on ? "0" : "1")
                   << "&amp;ret=/" << he(dirname) << "/" << he(fname) << "'>"
                   << (on ? "Disable" : "Enable") << "</a>\n"
